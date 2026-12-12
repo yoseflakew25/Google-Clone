@@ -26,3 +26,5 @@ coverage
 *.sln
 *.sw?
 config.bat
+.env
+.env.*
